@@ -1,4 +1,4 @@
-# Non-exhaustive list of scientific publications using GGIR, used GGIR algorithms, or contributed to the development and evaluation:
+This is a non-exhaustive list of scientific publications using GGIR, used GGIR algorithms, or contributed to the development and evaluation:
 
 ## 2017
 * Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. PLoSONE. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649
